@@ -70,3 +70,6 @@ There are several approaches to performing CRUD (Create, Read, Update, Delete) o
 | SQLC | Type-safe generated Go code | Requires a code-generation workflow |
 
 **Recommendation:** SQLC is a strong choice for this project because it combines the control and performance of handwritten SQL with the convenience of generated Go code.
+
+
+use go mod init and go mod tidy to install and manage the dependencies
